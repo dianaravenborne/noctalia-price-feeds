@@ -1,0 +1,36 @@
+{
+  "id": "price-feeds",
+  "name": "Price Feeds",
+  "version": "0.1.0",
+  "description": "Scrolling stock-ticker style crypto price feeds in the Noctalia top bar, with a click-to-open watchlist panel. Backed by CoinGecko's public API.",
+  "tags": [
+    "BarWidget",
+    "Utility",
+    "Finance"
+  ],
+  "minNoctaliaVersion": "4.6.1",
+  "author": "dianaravenborne",
+  "license": "MIT",
+  "repository": "https://github.com/dianaravenborne/noctalia-price-feeds",
+  "entryPoints": {
+    "main": "Main.qml",
+    "barWidget": "BarWidget.qml",
+    "panel": "Panel.qml",
+    "settings": "Settings.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {
+      "coins": ["bitcoin", "ethereum", "zcash"],
+      "fiat": "usd",
+      "refreshIntervalSeconds": 60,
+      "tickerSpeedPxPerSec": 40,
+      "tickerMaxWidthPx": 420,
+      "showChange": true,
+      "colorizeChange": true,
+      "apiKey": ""
+    }
+  }
+}
